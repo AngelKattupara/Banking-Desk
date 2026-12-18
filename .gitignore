@@ -1,0 +1,20 @@
+# Build output and local tools
+**/bin/
+**/obj/
+artifacts/
+.packages/
+**/.build-home/
+TestResults/
+**/TestResults/
+
+# IDE and user-specific settings
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Operating system files
+.DS_Store
+Thumbs.db
